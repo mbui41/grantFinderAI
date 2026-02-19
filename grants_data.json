@@ -1,0 +1,57 @@
+[
+  {
+    "id": "g1",
+    "name": "STEM Rising Scholars Grant",
+    "min_gpa": 3.2,
+    "max_income": 90000,
+    "majors": ["Computer Science", "Engineering", "Mathematics", "Biology"],
+    "citizenship": ["US Citizen", "Permanent Resident"],
+    "tags": ["research", "innovation", "community"],
+    "amount": 8000,
+    "deadline": "2026-03-15"
+  },
+  {
+    "id": "g2",
+    "name": "First-Generation Success Fund",
+    "min_gpa": 2.8,
+    "max_income": 70000,
+    "majors": ["Computer Science", "Business", "Psychology", "Education"],
+    "citizenship": ["US Citizen", "Permanent Resident", "International"],
+    "tags": ["first-gen", "leadership", "volunteer"],
+    "amount": 6000,
+    "deadline": "2026-02-10"
+  },
+  {
+    "id": "g3",
+    "name": "Future Health Leaders Award",
+    "min_gpa": 3.0,
+    "max_income": 100000,
+    "majors": ["Biology", "Nursing", "Public Health", "Chemistry"],
+    "citizenship": ["US Citizen", "Permanent Resident"],
+    "tags": ["healthcare", "service", "research"],
+    "amount": 7500,
+    "deadline": "2026-04-01"
+  },
+  {
+    "id": "g4",
+    "name": "AI for Good Grant",
+    "min_gpa": 3.4,
+    "max_income": 120000,
+    "majors": ["Computer Science", "Data Science", "Engineering"],
+    "citizenship": ["US Citizen", "Permanent Resident", "International"],
+    "tags": ["ai", "innovation", "ethics", "community"],
+    "amount": 10000,
+    "deadline": "2026-05-22"
+  },
+  {
+    "id": "g5",
+    "name": "Community Impact Micro-Grant",
+    "min_gpa": 2.5,
+    "max_income": 150000,
+    "majors": ["Computer Science", "Engineering", "Business", "Education", "Psychology", "Art"],
+    "citizenship": ["US Citizen", "Permanent Resident", "International"],
+    "tags": ["community", "volunteer", "leadership"],
+    "amount": 3000,
+    "deadline": "2026-01-20"
+  }
+]

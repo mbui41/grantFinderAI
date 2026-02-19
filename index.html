@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GrantFinder AI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>🎓 GrantFinder AI</h1>
+        <p>Find grants and auto-generate application drafts in seconds.</p>
+
+        <form id="profile-form">
+          <div class="grid">
+            <label>Name <input required name="name" /></label>
+            <label>Major <input required name="major" value="Computer Science" /></label>
+            <label>Year
+              <select name="year">
+                <option>Freshman</option>
+                <option>Sophomore</option>
+                <option selected>Junior</option>
+                <option>Senior</option>
+              </select>
+            </label>
+            <label>GPA <input required name="gpa" type="number" step="0.01" min="0" max="4" value="3.5" /></label>
+            <label>Family Income ($) <input required name="income" type="number" min="0" value="55000" /></label>
+            <label>Citizenship
+              <select name="citizenship">
+                <option>US Citizen</option>
+                <option>Permanent Resident</option>
+                <option>International</option>
+              </select>
+            </label>
+          </div>
+          <label>Interests/Tags (comma-separated)
+            <input name="tags" value="ai, community, leadership" />
+          </label>
+          <button type="submit">Find My Grants</button>
+        </form>
+      </section>
+
+      <section id="results" class="results"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
